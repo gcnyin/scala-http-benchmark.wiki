@@ -1,5 +1,3 @@
-# http4s performance testing under different cats-effect versions
-
 http4s version: 0.23.16
 
 CPU: Intel i5 12400f
